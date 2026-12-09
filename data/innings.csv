@@ -1,0 +1,401 @@
+match_id,date,batting_team,bowling_team,venue,runs_10,wkts_10,fours_10,sixes_10,dots_10,extras_10,runs_last3,crr_10,won_toss,period,final_total
+335982,2008-04-18,Kolkata Knight Riders,Royal Challengers Bangalore,M Chinnaswamy Stadium,87,1,7,4,22,10,19,8.7,0,early,222
+335984,2008-04-19,Rajasthan Royals,Delhi Daredevils,Feroz Shah Kotla,57,4,6,1,28,5,13,5.7,1,early,129
+335986,2008-04-20,Deccan Chargers,Kolkata Knight Riders,Eden Gardens,52,4,3,2,36,7,7,5.2,1,early,110
+335989,2008-04-23,Chennai Super Kings,Mumbai Indians,"MA Chidambaram Stadium, Chepauk",82,2,9,2,25,10,23,8.2,0,early,208
+335990,2008-04-24,Deccan Chargers,Rajasthan Royals,"Rajiv Gandhi International Stadium, Uppal",85,3,12,2,25,1,24,8.5,0,early,214
+335991,2008-04-25,Kings XI Punjab,Mumbai Indians,"Punjab Cricket Association Stadium, Mohali",94,2,10,2,21,3,24,9.4,0,early,182
+335993,2008-04-26,Kolkata Knight Riders,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",72,5,8,3,32,3,9,7.2,1,early,147
+335994,2008-04-27,Mumbai Indians,Deccan Chargers,Dr DY Patil Sports Academy,54,3,7,0,32,4,19,5.4,0,early,154
+335995,2008-04-27,Delhi Daredevils,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",69,4,9,0,25,6,15,6.9,1,early,158
+335996,2008-04-28,Chennai Super Kings,Royal Challengers Bangalore,M Chinnaswamy Stadium,65,2,5,2,25,3,22,6.5,1,early,178
+335997,2008-04-29,Kolkata Knight Riders,Mumbai Indians,Eden Gardens,60,3,8,1,33,5,13,6.0,1,early,137
+335998,2008-04-30,Delhi Daredevils,Royal Challengers Bangalore,Feroz Shah Kotla,91,1,13,1,19,3,20,9.1,0,early,191
+336000,2008-05-01,Rajasthan Royals,Kolkata Knight Riders,Sawai Mansingh Stadium,89,2,13,2,25,5,36,8.9,1,early,196
+335999,2008-05-01,Deccan Chargers,Kings XI Punjab,"Rajiv Gandhi International Stadium, Uppal",76,3,9,0,19,2,22,7.6,0,early,164
+336001,2008-05-02,Chennai Super Kings,Delhi Daredevils,"MA Chidambaram Stadium, Chepauk",82,2,12,0,25,6,28,8.2,1,early,169
+336034,2008-05-03,Royal Challengers Bangalore,Deccan Chargers,M Chinnaswamy Stadium,80,1,9,1,17,3,29,8.0,0,early,156
+336003,2008-05-03,Kings XI Punjab,Kolkata Knight Riders,"Punjab Cricket Association Stadium, Mohali",85,2,13,2,26,3,28,8.5,1,early,178
+336005,2008-05-04,Chennai Super Kings,Rajasthan Royals,Sawai Mansingh Stadium,58,5,7,0,32,6,17,5.8,1,early,109
+336006,2008-05-05,Royal Challengers Bangalore,Kings XI Punjab,M Chinnaswamy Stadium,51,3,6,0,35,4,19,5.1,0,early,126
+336007,2008-05-06,Chennai Super Kings,Deccan Chargers,"MA Chidambaram Stadium, Chepauk",66,4,9,0,32,8,23,6.6,0,early,144
+336008,2008-05-07,Rajasthan Royals,Mumbai Indians,Dr DY Patil Sports Academy,79,3,7,2,22,6,23,7.9,0,early,103
+336009,2008-05-08,Delhi Daredevils,Chennai Super Kings,Feroz Shah Kotla,83,2,11,0,16,6,24,8.3,0,early,187
+336015,2008-05-11,Delhi Daredevils,Rajasthan Royals,Sawai Mansingh Stadium,68,3,6,0,20,5,16,6.8,0,early,156
+336017,2008-05-13,Kolkata Knight Riders,Delhi Daredevils,Eden Gardens,69,2,7,1,25,8,21,6.9,1,early,133
+336018,2008-05-14,Chennai Super Kings,Mumbai Indians,Wankhede Stadium,57,4,9,0,34,3,21,5.7,0,early,156
+336020,2008-05-15,Delhi Daredevils,Deccan Chargers,Feroz Shah Kotla,76,1,7,2,22,4,20,7.6,0,early,194
+336023,2008-05-17,Rajasthan Royals,Royal Challengers Bangalore,Sawai Mansingh Stadium,94,0,9,2,21,19,31,9.4,0,early,197
+336024,2008-05-18,Mumbai Indians,Deccan Chargers,"Rajiv Gandhi International Stadium, Uppal",78,3,10,2,28,7,14,7.8,0,early,178
+336026,2008-05-19,Royal Challengers Bangalore,Delhi Daredevils,M Chinnaswamy Stadium,70,2,8,2,34,8,27,7.0,0,early,154
+336027,2008-05-20,Kolkata Knight Riders,Rajasthan Royals,Eden Gardens,59,2,10,0,35,5,19,5.9,0,early,147
+336029,2008-05-21,Royal Challengers Bangalore,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",41,4,3,0,32,3,14,4.1,1,early,126
+336028,2008-05-21,Kings XI Punjab,Mumbai Indians,Wankhede Stadium,84,1,8,3,23,2,31,8.4,0,early,189
+336031,2008-05-23,Deccan Chargers,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",70,0,7,2,25,3,25,7.0,0,early,175
+336032,2008-05-24,Mumbai Indians,Delhi Daredevils,Feroz Shah Kotla,81,1,8,4,30,7,11,8.1,0,early,176
+336002,2008-05-25,Deccan Chargers,Royal Challengers Bangalore,"Rajiv Gandhi International Stadium, Uppal",81,0,8,2,22,9,30,8.1,1,early,165
+336036,2008-05-26,Mumbai Indians,Rajasthan Royals,Sawai Mansingh Stadium,60,0,5,0,27,4,18,6.0,0,early,145
+336019,2008-05-28,Kings XI Punjab,Rajasthan Royals,"Punjab Cricket Association Stadium, Mohali",88,0,12,3,26,2,20,8.8,0,early,221
+336038,2008-05-30,Rajasthan Royals,Delhi Daredevils,Wankhede Stadium,83,3,13,1,27,2,18,8.3,0,early,192
+336040,2008-06-01,Chennai Super Kings,Rajasthan Royals,Dr DY Patil Sports Academy,75,2,6,2,20,3,24,7.5,0,early,163
+392181,2009-04-18,Mumbai Indians,Chennai Super Kings,Newlands,64,1,8,0,22,1,19,6.4,0,early,165
+392182,2009-04-18,Royal Challengers Bangalore,Rajasthan Royals,Newlands,57,4,7,0,28,1,18,5.7,1,early,133
+392184,2009-04-19,Kolkata Knight Riders,Deccan Chargers,Newlands,31,3,3,1,45,4,8,3.1,1,early,101
+392185,2009-04-20,Chennai Super Kings,Royal Challengers Bangalore,St George's Park,106,0,11,3,17,11,29,10.6,1,early,179
+392188,2009-04-22,Deccan Chargers,Royal Challengers Bangalore,Newlands,91,2,8,5,23,7,25,9.1,1,early,184
+392189,2009-04-23,Delhi Daredevils,Chennai Super Kings,Kingsmead,90,3,11,3,21,0,23,9.0,1,early,189
+392190,2009-04-23,Rajasthan Royals,Kolkata Knight Riders,Newlands,78,4,8,3,27,4,17,7.8,0,early,150
+392191,2009-04-24,Royal Challengers Bangalore,Kings XI Punjab,Kingsmead,71,3,9,1,28,1,18,7.1,1,early,168
+392192,2009-04-25,Deccan Chargers,Mumbai Indians,Kingsmead,88,1,9,4,24,5,21,8.8,1,early,168
+392194,2009-04-26,Royal Challengers Bangalore,Delhi Daredevils,St George's Park,74,3,5,2,26,5,25,7.4,1,early,149
+392198,2009-04-28,Delhi Daredevils,Rajasthan Royals,SuperSport Park,66,4,7,1,25,2,18,6.6,1,early,143
+392200,2009-04-29,Kings XI Punjab,Mumbai Indians,Kingsmead,50,3,2,1,25,4,18,5.0,1,early,119
+392199,2009-04-29,Kolkata Knight Riders,Royal Challengers Bangalore,Kingsmead,61,3,7,1,33,6,13,6.1,1,early,139
+392203,2009-05-01,Mumbai Indians,Kolkata Knight Riders,Buffalo Park,61,3,4,2,30,7,19,6.1,1,early,148
+392204,2009-05-01,Royal Challengers Bangalore,Kings XI Punjab,Kingsmead,62,3,5,2,30,3,18,6.2,1,early,145
+392206,2009-05-02,Chennai Super Kings,Delhi Daredevils,New Wanderers Stadium,77,2,7,3,25,3,19,7.7,0,early,163
+392205,2009-05-02,Deccan Chargers,Rajasthan Royals,St George's Park,58,3,6,2,33,4,18,5.8,1,early,141
+392208,2009-05-03,Mumbai Indians,Royal Challengers Bangalore,New Wanderers Stadium,53,3,6,1,36,3,25,5.3,1,early,149
+392207,2009-05-03,Kolkata Knight Riders,Kings XI Punjab,St George's Park,52,1,6,0,33,2,22,5.2,1,early,153
+392209,2009-05-04,Chennai Super Kings,Deccan Chargers,Buffalo Park,84,1,7,4,26,7,23,8.4,1,early,178
+392211,2009-05-05,Kolkata Knight Riders,Delhi Daredevils,Kingsmead,69,1,4,3,25,3,11,6.9,1,early,154
+392212,2009-05-06,Deccan Chargers,Mumbai Indians,SuperSport Park,63,3,3,4,31,5,17,6.3,1,early,145
+392213,2009-05-07,Royal Challengers Bangalore,Rajasthan Royals,SuperSport Park,49,4,4,1,35,4,11,4.9,0,early,105
+392217,2009-05-09,Rajasthan Royals,Chennai Super Kings,De Beers Diamond Oval,61,2,5,1,25,3,20,6.1,1,early,140
+392216,2009-05-09,Deccan Chargers,Kings XI Punjab,De Beers Diamond Oval,72,3,6,3,29,2,17,7.2,0,early,168
+392219,2009-05-10,Kolkata Knight Riders,Delhi Daredevils,New Wanderers Stadium,52,5,3,2,33,4,9,5.2,0,early,123
+392221,2009-05-12,Kolkata Knight Riders,Royal Challengers Bangalore,SuperSport Park,69,2,8,2,30,0,23,6.9,0,early,173
+392222,2009-05-12,Kings XI Punjab,Mumbai Indians,SuperSport Park,70,4,6,3,35,10,9,7.0,1,early,119
+392223,2009-05-13,Delhi Daredevils,Deccan Chargers,Kingsmead,81,3,8,3,27,5,21,8.1,0,early,173
+392224,2009-05-14,Chennai Super Kings,Royal Challengers Bangalore,Kingsmead,72,2,8,1,22,4,18,7.2,1,early,129
+392226,2009-05-15,Delhi Daredevils,Kings XI Punjab,OUTsurance Oval,52,4,4,0,33,10,7,5.2,0,early,120
+392227,2009-05-16,Mumbai Indians,Chennai Super Kings,St George's Park,70,2,6,3,27,3,19,7.0,1,early,147
+392228,2009-05-16,Kolkata Knight Riders,Deccan Chargers,New Wanderers Stadium,50,1,3,1,30,3,16,5.0,0,early,160
+392230,2009-05-17,Delhi Daredevils,Rajasthan Royals,OUTsurance Oval,60,2,5,0,25,3,22,6.0,1,early,150
+392229,2009-05-17,Kings XI Punjab,Deccan Chargers,New Wanderers Stadium,55,4,4,2,32,4,9,5.5,0,early,134
+392231,2009-05-18,Chennai Super Kings,Kolkata Knight Riders,SuperSport Park,83,2,9,0,20,13,16,8.3,1,early,188
+392232,2009-05-19,Delhi Daredevils,Royal Challengers Bangalore,New Wanderers Stadium,63,3,6,1,25,0,18,6.3,1,early,134
+392233,2009-05-20,Rajasthan Royals,Kolkata Knight Riders,Kingsmead,61,5,5,3,34,3,14,6.1,0,early,101
+392236,2009-05-21,Royal Challengers Bangalore,Deccan Chargers,SuperSport Park,64,2,7,1,32,1,25,6.4,1,early,170
+392235,2009-05-21,Mumbai Indians,Delhi Daredevils,SuperSport Park,72,3,9,0,29,13,29,7.2,0,early,165
+392237,2009-05-22,Delhi Daredevils,Deccan Chargers,SuperSport Park,83,2,11,1,28,6,23,8.3,0,early,153
+419106,2010-03-12,Kolkata Knight Riders,Deccan Chargers,Dr DY Patil Sports Academy,57,4,4,2,35,8,11,5.7,0,early,161
+419107,2010-03-13,Mumbai Indians,Rajasthan Royals,Brabourne Stadium,101,3,13,2,22,9,26,10.1,1,early,212
+419110,2010-03-14,Deccan Chargers,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",80,2,9,3,29,7,17,8.0,1,early,190
+419111,2010-03-15,Rajasthan Royals,Delhi Daredevils,"Sardar Patel Stadium, Motera",57,4,8,1,36,3,8,5.7,0,early,141
+419112,2010-03-16,Kings XI Punjab,Royal Challengers Bangalore,M Chinnaswamy Stadium,87,0,6,5,26,7,32,8.7,1,early,203
+419113,2010-03-16,Chennai Super Kings,Kolkata Knight Riders,Eden Gardens,59,3,7,0,27,2,18,5.9,1,early,164
+419114,2010-03-17,Mumbai Indians,Delhi Daredevils,Feroz Shah Kotla,112,2,12,3,14,12,32,11.2,0,early,218
+419115,2010-03-18,Rajasthan Royals,Royal Challengers Bangalore,M Chinnaswamy Stadium,45,3,3,0,31,4,12,4.5,0,early,92
+419117,2010-03-19,Deccan Chargers,Kings XI Punjab,Barabati Stadium,100,2,10,4,15,1,35,10.0,0,early,170
+419116,2010-03-19,Delhi Daredevils,Chennai Super Kings,Feroz Shah Kotla,89,1,12,2,25,6,22,8.9,1,early,185
+419118,2010-03-20,Rajasthan Royals,Kolkata Knight Riders,"Sardar Patel Stadium, Motera",92,3,15,0,19,5,33,9.2,1,early,168
+419119,2010-03-20,Mumbai Indians,Royal Challengers Bangalore,Brabourne Stadium,74,3,9,0,25,10,17,7.4,1,early,151
+419121,2010-03-21,Kings XI Punjab,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",59,3,7,1,30,0,18,5.9,0,early,136
+419122,2010-03-22,Kolkata Knight Riders,Mumbai Indians,Brabourne Stadium,67,0,7,1,26,10,21,6.7,1,early,155
+419123,2010-03-23,Royal Challengers Bangalore,Chennai Super Kings,M Chinnaswamy Stadium,67,3,10,0,31,10,15,6.7,0,early,171
+419124,2010-03-24,Rajasthan Royals,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",87,2,12,1,23,5,27,8.7,0,early,183
+419125,2010-03-25,Chennai Super Kings,Mumbai Indians,"Brabourne Stadium, Mumbai",85,2,9,2,21,6,30,8.5,0,early,180
+419128,2010-03-25,Delhi Daredevils,Royal Challengers Bangalore,M Chinnaswamy Stadium,95,2,9,2,14,2,20,9.5,0,early,183
+419126,2010-03-26,Deccan Chargers,Rajasthan Royals,"Sardar Patel Stadium, Motera",79,4,7,2,20,6,19,7.9,1,early,148
+419127,2010-03-27,Kolkata Knight Riders,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",75,2,10,0,29,10,20,7.5,1,early,183
+419129,2010-03-28,Rajasthan Royals,Chennai Super Kings,"Sardar Patel Stadium, Motera",96,1,9,4,18,3,28,9.6,1,early,177
+419131,2010-03-29,Delhi Daredevils,Kolkata Knight Riders,Feroz Shah Kotla,91,3,11,3,21,3,25,9.1,1,early,177
+419132,2010-03-30,Kings XI Punjab,Mumbai Indians,Brabourne Stadium,85,2,7,1,21,15,30,8.5,0,early,163
+419133,2010-03-31,Royal Challengers Bangalore,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",80,2,8,3,23,4,25,8.0,1,early,161
+419135,2010-04-01,Kolkata Knight Riders,Deccan Chargers,Eden Gardens,80,3,11,1,28,8,21,8.0,1,early,181
+419136,2010-04-02,Kings XI Punjab,Royal Challengers Bangalore,"Punjab Cricket Association Stadium, Mohali",74,2,11,0,26,5,28,7.4,1,early,181
+419138,2010-04-03,Mumbai Indians,Deccan Chargers,Brabourne Stadium,70,3,8,0,23,4,16,7.0,1,early,178
+419137,2010-04-03,Chennai Super Kings,Rajasthan Royals,"MA Chidambaram Stadium, Chepauk",91,2,11,3,23,3,14,9.1,1,early,246
+419139,2010-04-04,Kolkata Knight Riders,Kings XI Punjab,Eden Gardens,69,1,8,1,27,3,14,6.9,1,early,200
+419140,2010-04-04,Delhi Daredevils,Royal Challengers Bangalore,Feroz Shah Kotla,89,3,9,5,28,1,32,8.9,1,early,184
+419141,2010-04-05,Rajasthan Royals,Deccan Chargers,"Vidarbha Cricket Association Stadium, Jamtha",82,2,6,3,22,5,29,8.2,1,early,159
+419142,2010-04-06,Chennai Super Kings,Mumbai Indians,"MA Chidambaram Stadium, Chepauk",85,2,7,2,24,15,32,8.5,1,early,165
+419143,2010-04-07,Kings XI Punjab,Rajasthan Royals,Sawai Mansingh Stadium,86,2,10,2,21,7,28,8.6,1,early,153
+419144,2010-04-07,Kolkata Knight Riders,Delhi Daredevils,Eden Gardens,88,0,12,2,24,5,23,8.8,1,early,181
+419147,2010-04-10,Chennai Super Kings,Deccan Chargers,"Vidarbha Cricket Association Stadium, Jamtha",74,2,8,1,23,2,13,7.4,1,early,138
+419148,2010-04-10,Kolkata Knight Riders,Royal Challengers Bangalore,M Chinnaswamy Stadium,83,1,8,3,24,9,11,8.3,0,early,160
+419150,2010-04-11,Mumbai Indians,Rajasthan Royals,Sawai Mansingh Stadium,73,3,9,0,21,6,20,7.3,0,early,174
+419149,2010-04-11,Delhi Daredevils,Kings XI Punjab,Feroz Shah Kotla,63,5,7,0,37,13,10,6.3,1,early,111
+419151,2010-04-12,Deccan Chargers,Royal Challengers Bangalore,"Vidarbha Cricket Association Stadium, Jamtha",71,3,4,3,26,6,28,7.1,0,early,151
+419153,2010-04-13,Kolkata Knight Riders,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",51,4,3,1,34,11,21,5.1,1,early,139
+419152,2010-04-13,Mumbai Indians,Delhi Daredevils,Brabourne Stadium,66,2,6,0,25,8,12,6.6,1,early,183
+419154,2010-04-14,Rajasthan Royals,Royal Challengers Bangalore,Sawai Mansingh Stadium,53,3,6,0,34,3,22,5.3,1,early,130
+419155,2010-04-15,Chennai Super Kings,Delhi Daredevils,"MA Chidambaram Stadium, Chepauk",55,6,7,0,37,5,11,5.5,1,early,112
+419156,2010-04-16,Kings XI Punjab,Deccan Chargers,Himachal Pradesh Cricket Association Stadium,72,1,11,1,30,4,22,7.2,0,early,174
+419158,2010-04-17,Rajasthan Royals,Kolkata Knight Riders,Eden Gardens,73,2,11,1,26,1,16,7.3,1,early,132
+419157,2010-04-17,Mumbai Indians,Royal Challengers Bangalore,M Chinnaswamy Stadium,75,1,6,2,26,12,37,7.5,0,early,191
+419159,2010-04-18,Kings XI Punjab,Chennai Super Kings,Himachal Pradesh Cricket Association Stadium,86,1,12,2,24,3,28,8.6,0,early,192
+419160,2010-04-18,Deccan Chargers,Delhi Daredevils,Feroz Shah Kotla,79,4,9,3,25,2,27,7.9,1,early,145
+419161,2010-04-19,Mumbai Indians,Kolkata Knight Riders,Eden Gardens,69,2,7,1,23,1,22,6.9,1,early,133
+419162,2010-04-21,Mumbai Indians,Royal Challengers Bangalore,Dr DY Patil Sports Academy,81,4,10,0,25,9,19,8.1,1,early,184
+419163,2010-04-22,Chennai Super Kings,Deccan Chargers,Dr DY Patil Sports Academy,62,3,6,1,28,7,19,6.2,1,early,142
+419164,2010-04-24,Deccan Chargers,Royal Challengers Bangalore,Dr DY Patil Sports Academy,43,5,5,1,40,3,16,4.3,1,early,82
+419165,2010-04-25,Chennai Super Kings,Mumbai Indians,Dr DY Patil Sports Academy,58,2,3,3,28,3,15,5.8,1,early,168
+501199,2011-04-09,Deccan Chargers,Rajasthan Royals,"Rajiv Gandhi International Stadium, Uppal",69,3,6,2,29,4,18,6.9,0,early,137
+501201,2011-04-10,Delhi Daredevils,Mumbai Indians,Feroz Shah Kotla,53,4,5,2,35,1,13,5.3,1,middle,95
+501203,2011-04-11,Kolkata Knight Riders,Deccan Chargers,Eden Gardens,65,1,9,0,27,6,16,6.5,1,middle,163
+501205,2011-04-12,Royal Challengers Bangalore,Mumbai Indians,M Chinnaswamy Stadium,50,2,5,0,26,5,21,5.0,0,middle,140
+501207,2011-04-13,Kochi Tuskers Kerala,Pune Warriors,Dr DY Patil Sports Academy,65,4,8,1,31,2,23,6.5,1,middle,148
+501208,2011-04-14,Deccan Chargers,Royal Challengers Bangalore,"Rajiv Gandhi International Stadium, Uppal",73,2,9,1,26,6,21,7.3,0,middle,175
+501209,2011-04-15,Rajasthan Royals,Kolkata Knight Riders,Sawai Mansingh Stadium,67,1,7,1,27,7,30,6.7,0,middle,159
+501210,2011-04-15,Mumbai Indians,Kochi Tuskers Kerala,Wankhede Stadium,71,1,7,0,22,13,23,7.1,0,middle,182
+501211,2011-04-16,Chennai Super Kings,Royal Challengers Bangalore,"MA Chidambaram Stadium, Chepauk",80,1,9,2,20,2,26,8.0,1,middle,183
+501212,2011-04-16,Deccan Chargers,Kings XI Punjab,"Rajiv Gandhi International Stadium, Uppal",81,1,10,1,18,2,29,8.1,0,middle,165
+501213,2011-04-17,Pune Warriors,Delhi Daredevils,Dr DY Patil Sports Academy,98,3,8,6,27,5,32,9.8,0,middle,187
+501214,2011-04-17,Rajasthan Royals,Kolkata Knight Riders,Eden Gardens,61,4,6,1,27,2,22,6.1,0,middle,81
+501216,2011-04-19,Deccan Chargers,Delhi Daredevils,Feroz Shah Kotla,90,1,14,1,21,3,40,9.0,1,middle,168
+501219,2011-04-20,Kochi Tuskers Kerala,Kolkata Knight Riders,Eden Gardens,55,3,7,1,32,2,6,5.5,0,middle,132
+501218,2011-04-20,Pune Warriors,Mumbai Indians,Wankhede Stadium,60,5,7,1,34,9,25,6.0,1,middle,118
+501220,2011-04-21,Kings XI Punjab,Rajasthan Royals,"Punjab Cricket Association Stadium, Mohali",106,2,11,4,22,10,21,10.6,0,middle,195
+501222,2011-04-22,Kolkata Knight Riders,Royal Challengers Bangalore,Eden Gardens,76,1,7,1,24,10,17,7.6,0,middle,171
+501221,2011-04-22,Mumbai Indians,Chennai Super Kings,Wankhede Stadium,67,2,8,1,32,9,19,6.7,0,middle,164
+501223,2011-04-23,Delhi Daredevils,Kings XI Punjab,Feroz Shah Kotla,115,0,15,3,16,10,36,11.5,0,middle,231
+501225,2011-04-24,Kochi Tuskers Kerala,Rajasthan Royals,Sawai Mansingh Stadium,54,3,4,0,29,7,14,5.4,0,middle,109
+501224,2011-04-24,Mumbai Indians,Deccan Chargers,"Rajiv Gandhi International Stadium, Uppal",72,4,9,1,24,3,7,7.2,0,middle,172
+501226,2011-04-25,Chennai Super Kings,Pune Warriors,"MA Chidambaram Stadium, Chepauk",66,2,5,2,27,1,18,6.6,0,middle,142
+501227,2011-04-26,Delhi Daredevils,Royal Challengers Bangalore,Feroz Shah Kotla,69,3,8,0,23,3,23,6.9,0,middle,160
+501228,2011-04-27,Pune Warriors,Chennai Super Kings,Dr DY Patil Sports Academy,54,4,7,0,31,1,13,5.4,1,middle,141
+501230,2011-04-28,Kolkata Knight Riders,Delhi Daredevils,Feroz Shah Kotla,64,2,9,0,28,3,14,6.4,0,middle,148
+501231,2011-04-29,Mumbai Indians,Rajasthan Royals,Sawai Mansingh Stadium,50,4,3,1,28,2,15,5.0,0,middle,94
+501232,2011-04-29,Royal Challengers Bangalore,Pune Warriors,M Chinnaswamy Stadium,78,2,7,4,26,1,20,7.8,0,middle,181
+501234,2011-04-30,Kings XI Punjab,Kolkata Knight Riders,Eden Gardens,55,4,7,1,35,3,14,5.5,0,middle,119
+501233,2011-04-30,Delhi Daredevils,Kochi Tuskers Kerala,Nehru Stadium,46,3,4,0,34,7,10,4.6,1,middle,157
+501236,2011-05-01,Chennai Super Kings,Deccan Chargers,"MA Chidambaram Stadium, Chepauk",58,1,5,0,26,5,21,5.8,1,middle,165
+501235,2011-05-01,Pune Warriors,Rajasthan Royals,Sawai Mansingh Stadium,77,2,13,0,24,0,22,7.7,0,middle,143
+501237,2011-05-02,Mumbai Indians,Kings XI Punjab,Wankhede Stadium,67,1,7,1,24,4,27,6.7,0,middle,159
+501238,2011-05-02,Delhi Daredevils,Kochi Tuskers Kerala,Feroz Shah Kotla,62,3,7,2,33,4,14,6.2,0,middle,140
+501239,2011-05-03,Kolkata Knight Riders,Deccan Chargers,"Rajiv Gandhi International Stadium, Uppal",73,1,6,2,25,3,28,7.3,0,middle,169
+501241,2011-05-04,Mumbai Indians,Pune Warriors,Dr DY Patil Sports Academy,65,2,8,0,26,7,9,6.5,0,middle,160
+501243,2011-05-05,Deccan Chargers,Delhi Daredevils,"Rajiv Gandhi International Stadium, Uppal",67,2,10,0,26,3,19,6.7,0,middle,175
+501242,2011-05-05,Kochi Tuskers Kerala,Kolkata Knight Riders,Nehru Stadium,69,2,7,1,25,2,31,6.9,0,middle,156
+501247,2011-05-08,Kochi Tuskers Kerala,Royal Challengers Bangalore,M Chinnaswamy Stadium,72,3,9,0,25,5,14,7.2,1,middle,125
+501249,2011-05-09,Chennai Super Kings,Rajasthan Royals,Sawai Mansingh Stadium,84,1,9,2,20,3,18,8.4,0,middle,196
+501251,2011-05-10,Kings XI Punjab,Mumbai Indians,"Punjab Cricket Association Stadium, Mohali",86,1,9,1,25,16,32,8.6,0,middle,163
+501252,2011-05-11,Rajasthan Royals,Royal Challengers Bangalore,Sawai Mansingh Stadium,74,2,9,2,29,2,24,7.4,0,middle,146
+501253,2011-05-12,Chennai Super Kings,Delhi Daredevils,"MA Chidambaram Stadium, Chepauk",67,2,6,3,29,0,24,6.7,1,middle,176
+501254,2011-05-13,Kochi Tuskers Kerala,Kings XI Punjab,Holkar Cricket Stadium,103,1,8,4,22,19,27,10.3,0,middle,178
+501256,2011-05-14,Deccan Chargers,Mumbai Indians,Wankhede Stadium,53,3,1,3,27,2,16,5.3,1,middle,135
+501257,2011-05-15,Kings XI Punjab,Delhi Daredevils,Himachal Pradesh Cricket Association Stadium,70,1,11,1,32,5,26,7.0,0,middle,170
+501259,2011-05-16,Pune Warriors,Deccan Chargers,Dr DY Patil Sports Academy,62,5,7,2,34,0,17,6.2,0,middle,136
+501260,2011-05-17,Kings XI Punjab,Royal Challengers Bangalore,Himachal Pradesh Cricket Association Stadium,99,1,5,9,28,7,58,9.9,1,middle,232
+501262,2011-05-19,Pune Warriors,Kolkata Knight Riders,Dr DY Patil Sports Academy,54,3,5,1,29,2,22,5.4,0,middle,118
+501263,2011-05-20,Mumbai Indians,Rajasthan Royals,Wankhede Stadium,55,2,6,0,27,2,24,5.5,1,middle,133
+501266,2011-05-22,Chennai Super Kings,Royal Challengers Bangalore,M Chinnaswamy Stadium,36,4,4,0,41,4,9,3.6,0,middle,128
+501267,2011-05-22,Kolkata Knight Riders,Mumbai Indians,Eden Gardens,81,3,8,3,20,4,29,8.1,0,middle,175
+501268,2011-05-24,Royal Challengers Bangalore,Chennai Super Kings,Wankhede Stadium,73,2,7,1,24,11,22,7.3,0,middle,175
+501269,2011-05-25,Kolkata Knight Riders,Mumbai Indians,Wankhede Stadium,49,4,4,1,32,2,19,4.9,0,middle,147
+501271,2011-05-28,Chennai Super Kings,Royal Challengers Bangalore,"MA Chidambaram Stadium, Chepauk",94,0,3,5,15,6,33,9.4,1,middle,205
+548306,2012-04-04,Chennai Super Kings,Mumbai Indians,"MA Chidambaram Stadium, Chepauk",75,3,6,1,22,9,27,7.5,0,middle,112
+548309,2012-04-06,Rajasthan Royals,Kings XI Punjab,Sawai Mansingh Stadium,82,1,11,0,21,8,21,8.2,0,middle,191
+548308,2012-04-06,Pune Warriors,Mumbai Indians,Wankhede Stadium,51,4,4,0,30,6,17,5.1,0,middle,129
+548311,2012-04-07,Chennai Super Kings,Deccan Chargers,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,75,3,5,4,25,2,20,7.5,0,middle,193
+548310,2012-04-07,Royal Challengers Bangalore,Delhi Daredevils,M Chinnaswamy Stadium,69,4,6,2,27,3,14,6.9,0,middle,157
+548314,2012-04-09,Deccan Chargers,Mumbai Indians,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,61,3,3,4,29,0,15,6.1,1,middle,138
+548315,2012-04-10,Kolkata Knight Riders,Royal Challengers Bangalore,M Chinnaswamy Stadium,92,1,12,3,22,4,29,9.2,0,middle,165
+548316,2012-04-10,Chennai Super Kings,Delhi Daredevils,Feroz Shah Kotla,66,4,5,3,31,5,19,6.6,0,middle,110
+548317,2012-04-11,Mumbai Indians,Rajasthan Royals,Wankhede Stadium,80,3,7,3,20,3,19,8.0,0,middle,197
+548318,2012-04-12,Royal Challengers Bangalore,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",96,1,7,6,23,5,34,9.6,1,middle,205
+548319,2012-04-12,Pune Warriors,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",62,4,7,1,30,4,30,6.2,0,middle,115
+548320,2012-04-13,Rajasthan Royals,Kolkata Knight Riders,Eden Gardens,58,3,8,0,32,5,11,5.8,1,middle,131
+548322,2012-04-14,Chennai Super Kings,Pune Warriors,Subrata Roy Sahara Stadium,71,2,7,2,24,2,22,7.1,1,middle,155
+548325,2012-04-16,Mumbai Indians,Delhi Daredevils,Wankhede Stadium,43,5,5,0,34,4,13,4.3,0,middle,92
+548327,2012-04-17,Pune Warriors,Royal Challengers Bangalore,M Chinnaswamy Stadium,96,1,11,3,17,5,33,9.6,1,middle,182
+548326,2012-04-17,Deccan Chargers,Rajasthan Royals,Sawai Mansingh Stadium,83,0,11,0,21,8,20,8.3,1,middle,196
+548328,2012-04-18,Kings XI Punjab,Kolkata Knight Riders,"Punjab Cricket Association Stadium, Mohali",63,2,7,0,24,2,13,6.3,1,middle,124
+548330,2012-04-19,Chennai Super Kings,Pune Warriors,"MA Chidambaram Stadium, Chepauk",68,0,8,1,27,1,25,6.8,0,middle,164
+548321,2012-04-19,Deccan Chargers,Delhi Daredevils,Feroz Shah Kotla,84,2,10,1,18,2,25,8.4,1,middle,157
+548331,2012-04-20,Kings XI Punjab,Royal Challengers Bangalore,"Punjab Cricket Association Stadium, Mohali",70,3,7,1,25,2,19,7.0,0,middle,163
+548333,2012-04-21,Pune Warriors,Delhi Daredevils,Feroz Shah Kotla,88,1,9,3,23,8,32,8.8,0,middle,192
+548335,2012-04-22,Deccan Chargers,Kolkata Knight Riders,Barabati Stadium,67,1,6,1,19,2,19,6.7,0,middle,126
+548336,2012-04-23,Royal Challengers Bangalore,Rajasthan Royals,Sawai Mansingh Stadium,62,2,8,0,26,3,22,6.2,0,middle,189
+548337,2012-04-24,Pune Warriors,Delhi Daredevils,Subrata Roy Sahara Stadium,50,2,4,1,28,0,11,5.0,1,middle,146
+548339,2012-04-25,Kings XI Punjab,Mumbai Indians,"Punjab Cricket Association Stadium, Mohali",56,2,7,0,29,2,12,5.6,1,middle,168
+548341,2012-04-26,Deccan Chargers,Pune Warriors,Subrata Roy Sahara Stadium,71,2,5,3,24,6,18,7.1,1,middle,177
+548342,2012-04-27,Delhi Daredevils,Mumbai Indians,Feroz Shah Kotla,88,0,11,2,21,4,25,8.8,0,middle,207
+548343,2012-04-28,Kings XI Punjab,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",77,1,8,2,24,5,26,7.7,1,middle,156
+548344,2012-04-28,Kolkata Knight Riders,Royal Challengers Bangalore,Eden Gardens,87,0,14,1,27,3,32,8.7,1,middle,190
+548345,2012-04-29,Delhi Daredevils,Rajasthan Royals,Feroz Shah Kotla,73,2,9,1,24,3,20,7.3,1,middle,152
+548347,2012-04-30,Chennai Super Kings,Kolkata Knight Riders,"MA Chidambaram Stadium, Chepauk",74,2,6,2,25,3,24,7.4,1,middle,139
+548349,2012-05-01,Rajasthan Royals,Delhi Daredevils,Sawai Mansingh Stadium,80,1,11,1,22,3,18,8.0,1,middle,141
+548348,2012-05-01,Deccan Chargers,Pune Warriors,Barabati Stadium,58,2,5,1,25,3,22,5.8,1,middle,186
+548350,2012-05-02,Royal Challengers Bangalore,Kings XI Punjab,M Chinnaswamy Stadium,59,1,6,2,29,0,22,5.9,0,middle,158
+548351,2012-05-03,Mumbai Indians,Pune Warriors,Subrata Roy Sahara Stadium,72,2,8,1,25,8,23,7.2,1,middle,120
+548352,2012-05-04,Chennai Super Kings,Deccan Chargers,"MA Chidambaram Stadium, Chepauk",82,2,6,3,22,3,24,8.2,1,middle,160
+548354,2012-05-05,Rajasthan Royals,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",94,2,14,2,23,3,26,9.4,1,middle,177
+548353,2012-05-05,Kolkata Knight Riders,Pune Warriors,Eden Gardens,98,0,8,3,17,15,23,9.8,1,middle,150
+548356,2012-05-06,Deccan Chargers,Royal Challengers Bangalore,M Chinnaswamy Stadium,74,0,7,3,25,3,26,7.4,0,middle,181
+548359,2012-05-08,Kings XI Punjab,Deccan Chargers,"Rajiv Gandhi International Stadium, Uppal",86,2,7,3,21,6,30,8.6,0,middle,170
+548358,2012-05-08,Pune Warriors,Rajasthan Royals,Subrata Roy Sahara Stadium,56,2,2,0,21,6,18,5.6,1,middle,125
+548360,2012-05-09,Mumbai Indians,Royal Challengers Bangalore,Wankhede Stadium,48,3,4,0,33,7,19,4.8,0,middle,141
+548361,2012-05-10,Rajasthan Royals,Chennai Super Kings,Sawai Mansingh Stadium,61,3,6,1,31,11,27,6.1,0,middle,126
+548329,2012-05-10,Deccan Chargers,Delhi Daredevils,"Rajiv Gandhi International Stadium, Uppal",64,2,10,1,32,1,22,6.4,1,middle,187
+548362,2012-05-11,Royal Challengers Bangalore,Pune Warriors,Subrata Roy Sahara Stadium,88,1,5,6,24,6,19,8.8,0,middle,173
+548364,2012-05-12,Delhi Daredevils,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",52,4,3,1,27,3,20,5.2,0,middle,114
+548363,2012-05-12,Mumbai Indians,Kolkata Knight Riders,Eden Gardens,76,1,9,2,25,2,22,7.6,1,middle,182
+548366,2012-05-13,Deccan Chargers,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",76,2,7,1,22,3,27,7.6,1,middle,190
+548365,2012-05-13,Rajasthan Royals,Pune Warriors,Sawai Mansingh Stadium,77,1,8,3,28,2,26,7.7,1,middle,170
+548367,2012-05-14,Royal Challengers Bangalore,Mumbai Indians,M Chinnaswamy Stadium,69,3,4,3,31,6,21,6.9,0,middle,171
+548368,2012-05-14,Kolkata Knight Riders,Chennai Super Kings,Eden Gardens,86,0,10,3,21,1,29,8.6,0,middle,158
+548369,2012-05-15,Kings XI Punjab,Delhi Daredevils,Feroz Shah Kotla,64,4,11,0,32,3,10,6.4,1,middle,136
+548370,2012-05-16,Kolkata Knight Riders,Mumbai Indians,Wankhede Stadium,54,3,3,1,26,4,16,5.4,0,middle,140
+548372,2012-05-17,Royal Challengers Bangalore,Delhi Daredevils,Feroz Shah Kotla,79,1,11,2,29,2,28,7.9,0,middle,215
+548373,2012-05-18,Rajasthan Royals,Deccan Chargers,"Rajiv Gandhi International Stadium, Uppal",61,3,8,1,29,2,16,6.1,1,middle,126
+548374,2012-05-19,Kings XI Punjab,Delhi Daredevils,Himachal Pradesh Cricket Association Stadium,50,4,7,0,39,6,23,5.0,0,middle,141
+548376,2012-05-20,Deccan Chargers,Royal Challengers Bangalore,"Rajiv Gandhi International Stadium, Uppal",47,3,4,0,31,2,17,4.7,0,middle,132
+548377,2012-05-20,Rajasthan Royals,Mumbai Indians,Sawai Mansingh Stadium,74,2,9,2,31,5,34,7.4,1,middle,162
+548378,2012-05-22,Kolkata Knight Riders,Delhi Daredevils,Subrata Roy Sahara Stadium,68,1,6,2,22,2,17,6.8,1,middle,162
+548379,2012-05-23,Chennai Super Kings,Mumbai Indians,M Chinnaswamy Stadium,61,2,10,0,33,2,25,6.1,0,middle,187
+597999,2013-04-04,Royal Challengers Bangalore,Mumbai Indians,M Chinnaswamy Stadium,59,3,6,2,36,7,23,5.9,0,middle,156
+598000,2013-04-05,Sunrisers Hyderabad,Pune Warriors,"Rajiv Gandhi International Stadium, Uppal",60,2,7,0,25,3,14,6.0,0,middle,126
+598002,2013-04-06,Mumbai Indians,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",72,4,7,1,21,4,23,7.2,1,middle,148
+598001,2013-04-06,Rajasthan Royals,Delhi Daredevils,Feroz Shah Kotla,73,1,9,0,21,7,23,7.3,1,middle,165
+598004,2013-04-07,Royal Challengers Bangalore,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",55,3,4,0,32,7,13,5.5,1,middle,130
+598003,2013-04-07,Pune Warriors,Kings XI Punjab,Subrata Roy Sahara Stadium,38,5,4,0,35,1,11,3.8,1,middle,99
+598005,2013-04-08,Rajasthan Royals,Kolkata Knight Riders,Sawai Mansingh Stadium,63,2,9,0,28,3,21,6.3,0,middle,144
+598006,2013-04-09,Mumbai Indians,Delhi Daredevils,Wankhede Stadium,80,2,9,2,25,8,29,8.0,1,middle,209
+598007,2013-04-10,Kings XI Punjab,Chennai Super Kings,"Punjab Cricket Association Stadium, Mohali",72,3,9,1,25,4,22,7.2,0,middle,138
+598009,2013-04-11,Rajasthan Royals,Pune Warriors,Subrata Roy Sahara Stadium,72,1,10,0,22,3,23,7.2,1,middle,145
+598010,2013-04-12,Delhi Daredevils,Sunrisers Hyderabad,Feroz Shah Kotla,46,4,4,1,35,2,14,4.6,1,middle,114
+598011,2013-04-13,Mumbai Indians,Pune Warriors,Wankhede Stadium,72,2,10,1,26,1,18,7.2,1,middle,183
+598012,2013-04-13,Royal Challengers Bangalore,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",64,2,7,1,27,2,29,6.4,0,middle,165
+598013,2013-04-14,Kolkata Knight Riders,Sunrisers Hyderabad,Eden Gardens,76,1,10,1,24,3,19,7.6,1,middle,180
+598014,2013-04-14,Kings XI Punjab,Rajasthan Royals,Sawai Mansingh Stadium,57,4,5,1,31,5,18,5.7,0,middle,124
+598015,2013-04-15,Pune Warriors,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",78,0,11,1,21,3,25,7.8,1,middle,159
+598017,2013-04-16,Delhi Daredevils,Royal Challengers Bangalore,M Chinnaswamy Stadium,67,2,10,0,30,4,18,6.7,0,middle,152
+598018,2013-04-17,Sunrisers Hyderabad,Pune Warriors,Maharashtra Cricket Association Stadium,42,5,4,0,36,3,12,4.2,0,middle,119
+598020,2013-04-18,Chennai Super Kings,Delhi Daredevils,Feroz Shah Kotla,60,1,7,0,27,4,12,6.0,1,middle,169
+598021,2013-04-19,Kings XI Punjab,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",55,3,6,0,31,5,13,5.5,1,middle,123
+598023,2013-04-20,Rajasthan Royals,Royal Challengers Bangalore,M Chinnaswamy Stadium,66,3,9,2,33,0,32,6.6,0,late,117
+598022,2013-04-20,Kolkata Knight Riders,Chennai Super Kings,Eden Gardens,65,4,9,1,29,3,16,6.5,1,late,119
+598025,2013-04-21,Pune Warriors,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",77,0,9,1,24,2,20,7.7,0,late,185
+598024,2013-04-21,Mumbai Indians,Delhi Daredevils,Feroz Shah Kotla,57,2,4,2,27,0,22,5.7,1,late,161
+598026,2013-04-22,Rajasthan Royals,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",88,2,7,3,18,3,17,8.8,1,late,185
+598059,2013-04-23,Delhi Daredevils,Kings XI Punjab,Feroz Shah Kotla,54,3,5,1,30,3,9,5.4,0,late,120
+598029,2013-04-24,Kolkata Knight Riders,Mumbai Indians,Eden Gardens,81,2,10,2,25,2,16,8.1,1,late,159
+598030,2013-04-25,Sunrisers Hyderabad,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",62,4,7,0,28,8,13,6.2,1,late,159
+598031,2013-04-26,Kings XI Punjab,Kolkata Knight Riders,Eden Gardens,72,2,11,0,25,3,22,7.2,1,late,149
+598033,2013-04-27,Mumbai Indians,Royal Challengers Bangalore,Wankhede Stadium,97,1,9,4,20,7,38,9.7,1,late,194
+598034,2013-04-28,Chennai Super Kings,Kolkata Knight Riders,"MA Chidambaram Stadium, Chepauk",103,0,12,3,17,1,31,10.3,0,late,200
+598035,2013-04-28,Delhi Daredevils,Pune Warriors,Shaheed Veer Narayan Singh International Stadium,68,2,6,2,31,11,22,6.8,0,late,164
+598037,2013-04-29,Mumbai Indians,Kings XI Punjab,Wankhede Stadium,59,2,6,1,30,2,20,5.9,1,late,174
+598038,2013-04-30,Chennai Super Kings,Pune Warriors,Subrata Roy Sahara Stadium,55,2,5,1,26,1,21,5.5,1,late,164
+598039,2013-05-01,Mumbai Indians,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",60,2,6,1,31,4,18,6.0,1,late,129
+598040,2013-05-01,Kolkata Knight Riders,Delhi Daredevils,Shaheed Veer Narayan Singh International Stadium,50,5,7,1,40,2,8,5.0,1,late,136
+598042,2013-05-02,Royal Challengers Bangalore,Pune Warriors,Subrata Roy Sahara Stadium,75,1,4,2,22,12,35,7.5,1,late,187
+598041,2013-05-02,Chennai Super Kings,Kings XI Punjab,"MA Chidambaram Stadium, Chepauk",69,1,5,2,23,2,25,6.9,1,late,186
+598043,2013-05-03,Rajasthan Royals,Kolkata Knight Riders,Eden Gardens,71,2,6,1,21,6,32,7.1,1,late,132
+598044,2013-05-04,Delhi Daredevils,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",43,2,3,1,37,4,11,4.3,1,late,80
+598047,2013-05-05,Pune Warriors,Rajasthan Royals,Sawai Mansingh Stadium,92,0,13,1,25,9,26,9.2,1,late,178
+598064,2013-05-06,Royal Challengers Bangalore,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",88,0,10,2,23,6,21,8.8,0,late,190
+598049,2013-05-07,Delhi Daredevils,Rajasthan Royals,Sawai Mansingh Stadium,55,3,7,0,32,3,9,5.5,1,late,154
+598050,2013-05-07,Mumbai Indians,Kolkata Knight Riders,Wankhede Stadium,69,0,11,0,30,4,19,6.9,1,late,170
+598051,2013-05-08,Chennai Super Kings,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",91,1,7,6,25,2,36,9.1,0,late,223
+598052,2013-05-09,Kings XI Punjab,Rajasthan Royals,"Punjab Cricket Association Stadium, Mohali",74,1,9,1,24,2,23,7.4,0,late,145
+598053,2013-05-09,Kolkata Knight Riders,Pune Warriors,Subrata Roy Sahara Stadium,66,2,9,0,26,3,14,6.6,1,late,152
+598054,2013-05-10,Royal Challengers Bangalore,Delhi Daredevils,Feroz Shah Kotla,74,2,11,0,25,3,26,7.4,0,late,183
+598056,2013-05-11,Sunrisers Hyderabad,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",56,5,7,1,33,2,8,5.6,0,late,150
+598058,2013-05-12,Chennai Super Kings,Rajasthan Royals,Sawai Mansingh Stadium,75,0,10,0,24,5,31,7.5,0,late,141
+598057,2013-05-12,Royal Challengers Bangalore,Kolkata Knight Riders,JSCA International Stadium Complex,54,2,3,1,25,2,26,5.4,0,late,115
+598062,2013-05-14,Chennai Super Kings,Delhi Daredevils,"MA Chidambaram Stadium, Chepauk",71,2,6,1,27,8,10,7.1,1,late,168
+598045,2013-05-14,Royal Challengers Bangalore,Kings XI Punjab,M Chinnaswamy Stadium,52,1,7,0,29,0,15,5.2,0,late,174
+598063,2013-05-15,Mumbai Indians,Rajasthan Royals,Wankhede Stadium,81,1,7,4,26,4,21,8.1,0,late,166
+598028,2013-05-16,Kings XI Punjab,Delhi Daredevils,Himachal Pradesh Cricket Association Stadium,76,1,9,2,26,8,20,7.6,0,late,171
+598065,2013-05-17,Sunrisers Hyderabad,Rajasthan Royals,"Rajiv Gandhi International Stadium, Uppal",48,3,3,0,28,4,18,4.8,1,late,136
+598069,2013-05-19,Kolkata Knight Riders,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",56,2,6,0,33,7,14,5.6,1,late,130
+598067,2013-05-19,Pune Warriors,Delhi Daredevils,Subrata Roy Sahara Stadium,74,2,5,4,26,3,26,7.4,1,late,172
+598072,2013-05-24,Rajasthan Royals,Mumbai Indians,Eden Gardens,65,3,11,0,31,1,21,6.5,1,late,165
+598073,2013-05-26,Mumbai Indians,Chennai Super Kings,Eden Gardens,58,4,8,0,30,3,18,5.8,1,late,148
+729281,2014-04-17,Delhi Daredevils,Royal Challengers Bangalore,Sharjah Cricket Stadium,49,4,2,1,33,8,14,4.9,0,late,145
+729285,2014-04-18,Sunrisers Hyderabad,Rajasthan Royals,Sheikh Zayed Stadium,69,1,4,1,20,8,25,6.9,0,late,133
+729283,2014-04-18,Chennai Super Kings,Kings XI Punjab,Sheikh Zayed Stadium,102,0,9,4,19,12,26,10.2,1,late,205
+729287,2014-04-19,Mumbai Indians,Royal Challengers Bangalore,Dubai International Cricket Stadium,63,3,5,0,25,9,10,6.3,0,late,115
+729289,2014-04-19,Kolkata Knight Riders,Delhi Daredevils,Dubai International Cricket Stadium,63,2,3,0,23,12,19,6.3,1,late,166
+729293,2014-04-21,Chennai Super Kings,Delhi Daredevils,Sheikh Zayed Stadium,65,1,6,0,20,4,22,6.5,1,late,177
+729295,2014-04-22,Kings XI Punjab,Sunrisers Hyderabad,Sharjah Cricket Stadium,77,1,7,4,27,4,25,7.7,0,late,193
+729297,2014-04-23,Chennai Super Kings,Rajasthan Royals,Dubai International Cricket Stadium,71,3,6,3,27,1,18,7.1,0,late,140
+729299,2014-04-24,Kolkata Knight Riders,Royal Challengers Bangalore,Sharjah Cricket Stadium,82,2,6,4,22,1,25,8.2,0,late,150
+729303,2014-04-25,Mumbai Indians,Chennai Super Kings,Dubai International Cricket Stadium,57,2,7,1,31,0,20,5.7,1,late,141
+729301,2014-04-25,Sunrisers Hyderabad,Delhi Daredevils,Dubai International Cricket Stadium,81,1,8,3,24,4,24,8.1,1,late,184
+729307,2014-04-26,Kings XI Punjab,Kolkata Knight Riders,Sheikh Zayed Stadium,76,4,7,2,23,4,20,7.6,0,late,132
+729311,2014-04-27,Sunrisers Hyderabad,Chennai Super Kings,Sharjah Cricket Stadium,65,2,6,1,23,7,18,6.5,1,late,145
+729313,2014-04-28,Royal Challengers Bangalore,Kings XI Punjab,Dubai International Cricket Stadium,69,5,7,3,29,0,19,6.9,0,late,124
+729315,2014-04-29,Rajasthan Royals,Kolkata Knight Riders,Sheikh Zayed Stadium,63,2,8,0,31,5,14,6.3,1,late,152
+729317,2014-04-30,Sunrisers Hyderabad,Mumbai Indians,Dubai International Cricket Stadium,71,2,6,1,22,9,23,7.1,0,late,172
+733975,2014-05-03,Delhi Daredevils,Rajasthan Royals,Feroz Shah Kotla,71,3,8,1,22,1,21,7.1,0,late,152
+733977,2014-05-04,Sunrisers Hyderabad,Royal Challengers Bangalore,M Chinnaswamy Stadium,72,2,8,1,25,4,19,7.2,0,late,155
+733979,2014-05-05,Rajasthan Royals,Kolkata Knight Riders,"Sardar Patel Stadium, Motera",76,1,8,1,20,3,18,7.6,0,late,170
+733983,2014-05-06,Mumbai Indians,Royal Challengers Bangalore,Wankhede Stadium,85,4,5,4,27,21,27,8.5,0,late,187
+733985,2014-05-07,Delhi Daredevils,Kolkata Knight Riders,Feroz Shah Kotla,66,3,7,1,24,3,27,6.6,1,late,160
+733991,2014-05-09,Kings XI Punjab,Royal Challengers Bangalore,M Chinnaswamy Stadium,107,3,12,2,18,12,38,10.7,0,late,198
+733995,2014-05-10,Mumbai Indians,Chennai Super Kings,Wankhede Stadium,57,1,5,3,36,2,11,5.7,0,late,157
+733999,2014-05-11,Royal Challengers Bangalore,Rajasthan Royals,M Chinnaswamy Stadium,57,3,10,0,33,0,24,5.7,1,late,190
+733997,2014-05-11,Kings XI Punjab,Kolkata Knight Riders,Barabati Stadium,85,2,12,1,21,3,32,8.5,0,late,149
+734001,2014-05-12,Sunrisers Hyderabad,Mumbai Indians,"Rajiv Gandhi International Stadium, Uppal",70,2,9,2,32,3,21,7.0,1,late,157
+734005,2014-05-13,Royal Challengers Bangalore,Delhi Daredevils,M Chinnaswamy Stadium,60,2,4,2,27,4,23,6.0,0,late,186
+734003,2014-05-13,Rajasthan Royals,Chennai Super Kings,JSCA International Stadium Complex,84,1,7,4,28,9,34,8.4,1,late,148
+734007,2014-05-14,Sunrisers Hyderabad,Kings XI Punjab,"Rajiv Gandhi International Stadium, Uppal",72,1,7,2,28,6,15,7.2,0,late,205
+734009,2014-05-14,Mumbai Indians,Kolkata Knight Riders,Barabati Stadium,62,2,5,1,30,6,19,6.2,0,late,141
+734011,2014-05-15,Rajasthan Royals,Delhi Daredevils,"Sardar Patel Stadium, Motera",86,1,8,3,21,9,27,8.6,0,late,201
+734013,2014-05-18,Chennai Super Kings,Royal Challengers Bangalore,JSCA International Stadium Complex,55,2,5,2,31,2,10,5.5,1,late,138
+734015,2014-05-18,Sunrisers Hyderabad,Kolkata Knight Riders,"Rajiv Gandhi International Stadium, Uppal",77,3,7,4,30,6,27,7.7,1,late,142
+734017,2014-05-19,Mumbai Indians,Rajasthan Royals,"Sardar Patel Stadium, Motera",76,0,9,0,19,2,22,7.6,1,late,178
+734019,2014-05-19,Delhi Daredevils,Kings XI Punjab,Feroz Shah Kotla,84,1,9,2,23,4,18,8.4,0,late,164
+734021,2014-05-20,Royal Challengers Bangalore,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",48,2,5,0,31,2,19,4.8,1,late,160
+734023,2014-05-20,Chennai Super Kings,Kolkata Knight Riders,Eden Gardens,59,1,4,3,30,1,18,5.9,0,late,154
+734027,2014-05-22,Kolkata Knight Riders,Royal Challengers Bangalore,Eden Gardens,86,3,8,3,23,3,30,8.6,0,late,195
+734029,2014-05-22,Chennai Super Kings,Sunrisers Hyderabad,JSCA International Stadium Complex,81,3,8,4,26,4,13,8.1,0,late,185
+734033,2014-05-23,Kings XI Punjab,Rajasthan Royals,"Punjab Cricket Association Stadium, Mohali",83,2,12,2,27,4,27,8.3,0,late,179
+734037,2014-05-24,Sunrisers Hyderabad,Kolkata Knight Riders,Eden Gardens,78,2,12,1,37,16,16,7.8,0,late,160
+734035,2014-05-24,Royal Challengers Bangalore,Chennai Super Kings,M Chinnaswamy Stadium,56,3,4,2,32,1,17,5.6,0,late,154
+734043,2014-05-27,Kolkata Knight Riders,Kings XI Punjab,Eden Gardens,73,3,7,2,20,4,15,7.3,0,late,163
+734047,2014-05-30,Kings XI Punjab,Chennai Super Kings,Wankhede Stadium,109,0,10,5,18,7,28,10.9,0,late,226
+734049,2014-06-01,Kings XI Punjab,Kolkata Knight Riders,M Chinnaswamy Stadium,58,2,4,1,27,1,22,5.8,0,late,199
+829705,2015-04-08,Mumbai Indians,Kolkata Knight Riders,Eden Gardens,57,3,8,1,33,2,15,5.7,0,late,168
+829707,2015-04-09,Chennai Super Kings,Delhi Daredevils,"MA Chidambaram Stadium, Chepauk",82,3,10,0,23,12,17,8.2,0,late,150
+829709,2015-04-10,Rajasthan Royals,Kings XI Punjab,Maharashtra Cricket Association Stadium,73,3,7,1,26,14,28,7.3,0,late,162
+829711,2015-04-11,Chennai Super Kings,Sunrisers Hyderabad,"MA Chidambaram Stadium, Chepauk",89,1,8,5,30,13,24,8.9,1,late,209
+829713,2015-04-11,Kolkata Knight Riders,Royal Challengers Bangalore,Eden Gardens,77,0,10,1,20,2,19,7.7,0,late,177
+829715,2015-04-12,Delhi Daredevils,Rajasthan Royals,Feroz Shah Kotla,84,1,9,3,23,3,30,8.4,0,late,184
+829721,2015-04-14,Mumbai Indians,Rajasthan Royals,"Sardar Patel Stadium, Motera",45,4,6,0,38,1,10,4.5,1,late,164
+829727,2015-04-16,Sunrisers Hyderabad,Rajasthan Royals,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,55,3,7,1,37,4,15,5.5,0,late,127
+829731,2015-04-18,Delhi Daredevils,Sunrisers Hyderabad,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,80,1,5,4,24,5,34,8.0,1,late,167
+829733,2015-04-18,Kings XI Punjab,Kolkata Knight Riders,Maharashtra Cricket Association Stadium,77,3,7,3,28,7,27,7.7,0,late,155
+829735,2015-04-19,Chennai Super Kings,Rajasthan Royals,"Sardar Patel Stadium, Motera",68,4,7,2,29,0,28,6.8,1,late,156
+829737,2015-04-19,Mumbai Indians,Royal Challengers Bangalore,M Chinnaswamy Stadium,83,1,11,2,29,10,24,8.3,0,late,209
+829741,2015-04-21,Rajasthan Royals,Kings XI Punjab,"Sardar Patel Stadium, Motera",90,0,10,2,20,7,40,9.0,0,late,191
+829745,2015-04-22,Chennai Super Kings,Royal Challengers Bangalore,M Chinnaswamy Stadium,81,2,8,5,32,6,34,8.1,0,late,181
+829747,2015-04-23,Delhi Daredevils,Mumbai Indians,Feroz Shah Kotla,65,1,4,3,27,4,16,6.5,0,late,190
+829749,2015-04-24,Rajasthan Royals,Royal Challengers Bangalore,"Sardar Patel Stadium, Motera",73,3,6,3,23,2,19,7.3,0,late,130
+829751,2015-04-25,Mumbai Indians,Sunrisers Hyderabad,Wankhede Stadium,72,2,9,1,25,5,23,7.2,1,late,157
+829753,2015-04-25,Chennai Super Kings,Kings XI Punjab,"MA Chidambaram Stadium, Chepauk",97,1,9,5,28,9,23,9.7,1,late,192
+829757,2015-04-26,Delhi Daredevils,Royal Challengers Bangalore,Feroz Shah Kotla,54,4,4,1,31,7,14,5.4,0,late,95
+829759,2015-04-27,Sunrisers Hyderabad,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",76,3,12,1,26,1,15,7.6,0,late,150
+829765,2015-04-28,Chennai Super Kings,Kolkata Knight Riders,"MA Chidambaram Stadium, Chepauk",73,3,8,3,32,9,18,7.3,0,late,134
+829763,2015-04-29,Royal Challengers Bangalore,Rajasthan Royals,M Chinnaswamy Stadium,83,2,13,1,29,8,16,8.3,0,late,200
+829723,2015-04-30,Chennai Super Kings,Kolkata Knight Riders,Eden Gardens,88,5,12,3,30,10,15,8.8,0,late,165
+829769,2015-05-01,Mumbai Indians,Rajasthan Royals,Wankhede Stadium,81,2,10,1,22,5,29,8.1,0,late,187
+829767,2015-05-01,Kings XI Punjab,Delhi Daredevils,Feroz Shah Kotla,46,6,5,0,31,2,15,4.6,0,late,118
+829773,2015-05-02,Sunrisers Hyderabad,Chennai Super Kings,"Rajiv Gandhi International Stadium, Uppal",107,2,14,3,17,3,27,10.7,0,late,192
+829777,2015-05-03,Rajasthan Royals,Delhi Daredevils,Brabourne Stadium,74,1,10,0,26,6,21,7.4,0,late,189
+829775,2015-05-03,Mumbai Indians,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",96,0,12,2,18,2,36,9.6,1,late,172
+829781,2015-05-04,Kolkata Knight Riders,Sunrisers Hyderabad,Eden Gardens,77,1,8,1,24,5,17,7.7,0,late,167
+829779,2015-05-04,Chennai Super Kings,Royal Challengers Bangalore,"MA Chidambaram Stadium, Chepauk",68,2,8,1,28,4,24,6.8,1,late,148
+829783,2015-05-05,Delhi Daredevils,Mumbai Indians,Wankhede Stadium,69,3,8,2,31,2,17,6.9,1,late,152
+829785,2015-05-06,Royal Challengers Bangalore,Kings XI Punjab,M Chinnaswamy Stadium,104,0,7,8,23,6,33,10.4,0,late,226
+829787,2015-05-07,Sunrisers Hyderabad,Rajasthan Royals,Brabourne Stadium,88,1,13,1,28,10,30,8.8,0,late,201
+829761,2015-05-07,Kolkata Knight Riders,Delhi Daredevils,Eden Gardens,72,2,7,2,28,4,21,7.2,1,late,171
+829789,2015-05-08,Chennai Super Kings,Mumbai Indians,"MA Chidambaram Stadium, Chepauk",67,3,8,1,31,5,18,6.7,1,late,158
+829793,2015-05-09,Sunrisers Hyderabad,Delhi Daredevils,Shaheed Veer Narayan Singh International Stadium,62,2,5,1,26,2,15,6.2,1,late,163
+829791,2015-05-09,Kings XI Punjab,Kolkata Knight Riders,Eden Gardens,75,1,5,4,27,3,27,7.5,1,late,183
+829795,2015-05-10,Royal Challengers Bangalore,Mumbai Indians,Wankhede Stadium,88,1,8,3,21,5,42,8.8,1,late,235
+829797,2015-05-10,Chennai Super Kings,Rajasthan Royals,"MA Chidambaram Stadium, Chepauk",60,2,5,2,30,1,17,6.0,1,late,157
+829799,2015-05-11,Sunrisers Hyderabad,Kings XI Punjab,"Rajiv Gandhi International Stadium, Uppal",86,1,11,2,24,4,28,8.6,1,late,185
+829801,2015-05-12,Chennai Super Kings,Delhi Daredevils,Shaheed Veer Narayan Singh International Stadium,46,3,5,1,37,0,22,4.6,1,late,119
+829805,2015-05-14,Mumbai Indians,Kolkata Knight Riders,Wankhede Stadium,67,3,8,1,29,3,19,6.7,0,late,171
+829811,2015-05-16,Rajasthan Royals,Kolkata Knight Riders,Brabourne Stadium,107,1,10,4,15,7,27,10.7,1,late,199
+829809,2015-05-16,Kings XI Punjab,Chennai Super Kings,"Punjab Cricket Association Stadium, Mohali",56,5,7,1,34,1,13,5.6,1,late,130
+829813,2015-05-17,Delhi Daredevils,Royal Challengers Bangalore,M Chinnaswamy Stadium,91,1,9,3,17,4,34,9.1,0,late,187
+829817,2015-05-19,Mumbai Indians,Chennai Super Kings,Wankhede Stadium,86,0,7,5,27,3,33,8.6,1,late,187
+829821,2015-05-22,Royal Challengers Bangalore,Chennai Super Kings,JSCA International Stadium Complex,46,3,3,2,37,1,10,4.6,0,late,139
+829823,2015-05-24,Mumbai Indians,Chennai Super Kings,Eden Gardens,98,1,10,5,22,2,29,9.8,0,late,202
